@@ -1,6 +1,6 @@
 ## Qstreamer
 The main while loop checks that both files (`SWAP_IMG_FILE` and `SWAP_RDY_FILE` ) are present.<br/>
-If one or both are present, [MainEvent.cpp](https://github.com/Qengineering/RPiMotionCam/wiki/MainEvent.cpp#mainevent) has not yet processed the image.<br/>
+If one or both are present, [MainEvent.cpp](https://github.com/Qengineering/RPiMotionCam/wiki/MainEvent.cpp) has not yet processed the image.<br/>
 Until then, Qstreamer captures frames without doing anything with them. This way, latency stays low.<br/>
 Once both files are deleted by MainEvent, Qstreamer sends the most recent frame by storing it in `SWAP_IMG_FILE`.<br/>
 The empty file `SWAP_RDY_FILE` is created after this save completes.<br/>
