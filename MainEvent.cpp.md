@@ -1,5 +1,7 @@
 ## MainEvent
-
+MainEvents while loop checks for the presents of `SWAP_RDY_FILE`, indication [Qstreamer]() has saved a new frame `SWAP_IMG_FILE`.<br/>
+It reads the frame and immediately deletes both files. Qstreamer notices this and starts collecting a new image.<br/>
+Notifying Qstreamer after MainEvent's analysis is complete makes sense, but before Qstreamer has its next frame ready to read, MainEvent becomes inactive.<br/> It lowers the FPS. Better to get Qstreamer working while MotionEvent is also running. That's why we use different processes instead of threading.
 ```cpp
 #include <stdio.h>
 #include <chrono>
