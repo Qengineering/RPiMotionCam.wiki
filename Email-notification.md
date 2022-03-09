@@ -1,4 +1,4 @@
-## email notification
+## Email notification
 **If you use our image it's already installed.**<br/>
 We use gmail as it can forward your mails to any other address.<br/>
 However, if you want to install the email engine on another RPi, here are the steps.<br/>
