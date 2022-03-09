@@ -8,6 +8,7 @@ $ sudo nano /etc/msmtprc
 ```
 ![output image]( https://qengineering.eu/images/Email_google.webp )<br/><br/>
 Close with `<Ctrl>+<X>, <Y>, <Enter>`. <br/><br/>
+## Less secure apps
 Before you can send an email to any address, you'll need to enable Gmail to process your emails from the Raspberry Pi, a device that doesn't meet all of Google's security requirements. To do so, log in to your profile on your google account. Allow access to less secure apps here.<br/><br/>
 ![output image]( https://qengineering.eu/images/LessSecureApp2.webp )<br/><br/>
 Now you can test the connection with the next command:<br/>
