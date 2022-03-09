@@ -20,6 +20,7 @@ $ go get github.com/prasmussen/gdrive
 $ cd ~/go/bin
 $ sudo cp ./gdrive /usr/local/bin
 ```
+## Authorization key
 The next step is getting the authorization key from Google. With the key in place, you can access your Gdrive.<br/>
 The key is only valid for the current Raspberry Pi and is located at `/home/pi/.gdrive` <br/>
 Note that everyone with access to this file has access to your Gdrive. Be careful.<br/><br/>
