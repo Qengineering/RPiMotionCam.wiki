@@ -1,4 +1,5 @@
 - ### [Home](https://github.com/Qengineering/RPiMotionCam/wiki)
+  * [Overlay](https://github.com/Qengineering/RPiMotionCam/wiki#overlay)
   * [Settings](https://github.com/Qengineering/RPiMotionCam/wiki/Settings#settings)
   * [Resolution](https://github.com/Qengineering/RPiMotionCam/wiki/Resolution#changing-the-resolution)
   * [Auto start](https://github.com/Qengineering/RPiMotionCam/wiki/Auto-start)
