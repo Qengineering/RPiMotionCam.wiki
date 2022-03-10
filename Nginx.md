@@ -2,6 +2,8 @@
 
 :point_right:  **If you use our image it's already installed.**<br/>
 However, if you want to install it on another RPi, here are the steps.<br/>
+Note the use of the `dev/shm` folder for storing the HLS fragments.<br/>
+The folder resides in RAM, so there is no writing to the SD card.<br/>
 ```
 $ sudo apt-get install libpcre3-dev libssl-dev libomxil-bellagio-dev
 $ sudo apt-get install nginx
