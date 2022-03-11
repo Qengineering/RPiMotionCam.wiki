@@ -6,6 +6,20 @@ However, if you want to install the email engine on another RPi, here are the st
 $ sudo apt-get install msmtp ca-certificates
 $ sudo nano /etc/msmtprc
 ```
+```
+account default
+host smtp.gmail.com
+port 587
+logfile /tmp/msmtp.log
+tls on
+tls_starttls on
+tls_trust_file /etc/ssl/certs/ca-certificates.crt
+
+auth login
+user username@gmail.com
+password thepassword
+from First Last Name
+```
 ![output image]( https://qengineering.eu/images/Email_google.webp )<br/><br/>
 Close with `<Ctrl>+<X>, <Y>, <Enter>`. <br/><br/>
 ## Less secure apps
