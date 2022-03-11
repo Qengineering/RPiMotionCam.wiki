@@ -160,7 +160,7 @@ if [ ! -e /media/cam ]; then
     sudo chmod -R a+rwx $1
 fi
 ```
-And make it executable again with `$ sudo chmod 755 /usr/local/bin/MkRec.sh`<br/>
+And make it executable again with `$ sudo chmod 755 /usr/local/bin/MkRecDir.sh`<br/>
 The last action is the `var/www/html/index.html` page
 ```html
 <!DOCTYPE html>
