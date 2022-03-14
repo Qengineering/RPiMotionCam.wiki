@@ -7,8 +7,9 @@ Once opened you see:
 @xscreensaver -no-splash
 @lxterminal -e /usr/local/bin/StartCam.sh
 ```
-The last line starts the motion camera application. You may remove this line.<br/>
+The last line starts the StartCam.sh script. You may remove this line.<br/>
 Do not alter the others because the RPi desktop needs them to start properly.<br/>
+StartCam.sh
 ```
 #!/bin/sh
 sleep 10
