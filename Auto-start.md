@@ -8,7 +8,7 @@ Once opened you see:
 @lxterminal -e /usr/local/bin/StartCam.sh
 ```
 The last line starts the StartCam.sh script. You may remove this line.<br/>
-Do not alter the others because the RPi desktop needs them to start properly.<br/>
+Do not alter the others because the RPi desktop needs them to start properly.<br/><br/>
 StartCam.sh
 ```
 #!/bin/sh
@@ -31,6 +31,9 @@ Icon=/home/pi/software/Motion/CamIcon.png
 Exec=lxterminal -e MotionEvent
 Name[en_GB]=Motion
 ```
+Before you can start the application by clicking the icon, you need to allow action in the _File Manager_.<br/>
+Go to menu option `Edit->Preferences`, here check `Don't ask options on launch executable file`<br/>
+![output image]( https://qengineering.eu/images/IconStartExploderMotion.webp )<br/>
 ## Menu icon
 The menu entry is defined in `/usr/share/applications/motion-cam.desktop`<br/>
 ```
