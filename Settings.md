@@ -15,4 +15,4 @@ You have the following settings:<br/>
 | reset_trig = 0.1 | Threshold to reset a motion event. |
 | no_sec_mail = 90 | After an email is sent, no second email within `x` seconds.<br/>(No need for an avalanche of emails once your kid has let the dog loose in the backyard). |
 | gdrive = 1 |  `1` enables Gdrive storage, `0` disables storage. |
-| up_and_del = 1 | `1` deletes a recording from the Raspberry Pi (SD card or USB) once uploaded to Gdrive. Recording are temporarily stored in /dev/shm/rec/. Highly recommended!<br/>`0` saves all recordings in /home/pi/Videos, which will eventually take up all the space on your system. If not taken care of often, your Raspberry PI will crash due to memory shortage. |
+| up_and_del = 1 | `1` deletes a recording from the Raspberry Pi (SD card or USB) once uploaded to Gdrive. Recording are temporarily stored in `/dev/shm/rec/`. Highly recommended!<br/>`0` saves all recordings in `/home/pi/Videos`, which will eventually take up all the space on your system. If not taken care of often, your Raspberry PI will crash due to memory shortage. |
