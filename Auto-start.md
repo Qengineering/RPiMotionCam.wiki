@@ -18,6 +18,10 @@ MotionEvent
 The simple script waits for 10 seconds to give the RPi time to establish the internet and mail connection.<br/>
 After this time, it starts MotionEvent, also located in `/usr/local/bin`.
 
+Before you can use StartCam.sh make it executable with
+```
+sudo chmod 755 /usr/local/bin/StartCam.sh
+```
 ## Desktop icon
 The desktop icon is defined in `~/Desktop/Camera.desktop`<br/>
 ```
