@@ -5,7 +5,7 @@ The programs found at `/usr/local/bin`
 | ------- | ----------- |
 | gdrive | Google Drive command line tool. |
 | Google.sh | Script for uploading and removing recordings. |   
-| MkRecDir.sh | Makes a folder for saving recordings. |
+| MkRecDir.sh | Makes the recordings folder. |
 | MotionEvent | The main program. |
 | opencv_ | OpenCV executables (don't remove). |
 | Qstreamer | The streamer and frame grabber for MotionEvent. |
