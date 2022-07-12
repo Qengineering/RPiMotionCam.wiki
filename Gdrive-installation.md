@@ -15,9 +15,21 @@ $ go version
 ```
 With GO working, you can install gdrive.
 Because there is no Python wheel, we need to install it from the source. Hence the need for GO.<br/>
+#### 32-bit OS
+No extra environment variables are needed because the downloaded GO version targeted an armv6, which is always 32-bit.
 ```
 $ go get github.com/prasmussen/gdrive
 $ cd ~/go/bin
+$ sudo cp ./gdrive /usr/local/bin
+```
+#### 64-bit OS
+Additional environment variables are needed, if you're using a Buster or Bullseye 64-bit Raspberry Pi OS.<br/>
+Otherwise, you get the following error: `gcc: error: unrecognized command line option '-marm';`
+```
+$ export GOARCH=arm64
+$ export GOOS=linux
+$ go get github.com/prasmussen/gdrive
+$ cd ~/go/bin/linux_arm64
 $ sudo cp ./gdrive /usr/local/bin
 ```
 ## Authorization key
