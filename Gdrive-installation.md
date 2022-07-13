@@ -16,7 +16,7 @@ $ go version
 With GO working, you can install gdrive.
 Because there is no Python wheel, we need to install it from the source. Hence the need for GO.<br/>
 #### 32-bit OS
-No extra environment variables are needed because the downloaded GO version targeted an armv6, which is always 32-bit.
+No extra environment variables are needed because the downloaded GO version targeted armv6, a 32-bit architecture.
 ```
 $ go get github.com/prasmussen/gdrive
 $ cd ~/go/bin
