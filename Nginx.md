@@ -154,7 +154,7 @@ ffmpeg -input_format h264 -f video4linux2 -video_size 1296x972  -framerate 15 -i
 We must make recordings possible and use a script `$ sudo nano /usr/local/bin/MkRecDir.sh`
 ```
 #!/bin/sh
-if [ ! -e /media/cam ]; then
+if [ ! -e $1 ]; then
     sudo mkdir -p $1
     sudo chown -R www-data:www-data $1
     sudo chmod -R a+rwx $1
