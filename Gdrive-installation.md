@@ -3,8 +3,8 @@ Gdrive is a command-line tool for managing your Google Gdrive from the Raspberry
 :point_right: **If you use our image it's already installed.**<br/><br/>
 However, if you want to install it on another RPi, here are the steps.<br/>
 Start with the installation of Googles GO.<br/>
-Find `go1.17.7.linux-armv6l.tar.gz` at the [download page](https://go.dev/dl/).<br/>
-You have probably an armv8 (RPi Z2, 3 or 4), but the armv6 will work and is the only option here.<br/>
+Start with the installation of Googles GO.<br/>
+#### 32-bit OS
 ```
 $ wget https://go.dev/dl/go1.17.7.linux-armv6l.tar.gz
 $ sudo tar -C /usr/local -xzf go1.17.7.linux-armv6l.tar.gz
@@ -13,23 +13,19 @@ $ export PATH=$PATH:/usr/local/go/bin
 $ go version
 # output go version go1.17.7 linux/arm
 ```
-With GO working, you can install gdrive.
-Because there is no Python wheel, we need to install it from the source. Hence the need for GO.<br/>
-#### 32-bit OS
-No extra environment variables are needed because the downloaded GO version targeted armv6, a 32-bit architecture.
+#### 64-bit OS
+```
+$ wget https://go.dev/dl/go1.17.7.linux-arm64.tar.gz
+$ sudo tar -C /usr/local -xzf go1.17.7.linux-arm64.tar.gz
+$ export PATH=$PATH:/usr/local/go/bin
+# check the version
+$ go version
+# output go version go1.17.7.7 linux/arm64
+```
+The next step is building gdrive.
 ```
 $ go get github.com/prasmussen/gdrive
 $ cd ~/go/bin
-$ sudo cp ./gdrive /usr/local/bin
-```
-#### 64-bit OS
-Additional environment variables are needed, if you're using a Buster or Bullseye 64-bit Raspberry Pi OS.<br/>
-Otherwise, you get the following error: `gcc: error: unrecognized command line option '-marm';`
-```
-$ export GOARCH=arm64
-$ export GOOS=linux
-$ go get github.com/prasmussen/gdrive
-$ cd ~/go/bin/linux_arm64
 $ sudo cp ./gdrive /usr/local/bin
 ```
 ## Authorization key
