@@ -31,7 +31,7 @@ $ sudo cp ./gdrive /usr/local/bin
 ## Authorization key
 The next step is getting the authorization key from Google. With the key in place, you can access your Gdrive.<br/>
 The key is only valid for the current Raspberry Pi and will be stored at `/home/pi/.config/gdrive3` <br/>
-![output image]( https://qengineering.eu/github/GoogleConfig2.webp )<br/>
+![output image]( https://qengineering.eu/github/GoogleConfig3.webp )<br/>
 Note that everyone with access to this file has access to your Gdrive. Be careful.<br/><br/>
 :point_right:The whole procedure involves **many** steps. Follow the guide carefully.<br><br>
 ### 1 Create a Google account.<br>
