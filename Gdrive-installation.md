@@ -26,7 +26,7 @@ Now, with sufficient memory available, build the gdrive executable.
 $ git clone https://github.com/glotlabs/gdrive.git
 $ cd ~/gdrive
 $ cargo build --release
-$ sudo cp ./gdrive /usr/local/bin
+$ sudo cp ./target/release/gdrive /usr/local/bin
 ```
 ## Authorization key
 The next step is getting the authorization key from Google. With the key in place, you can access your Gdrive.<br/>
