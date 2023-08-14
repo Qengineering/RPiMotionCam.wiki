@@ -10,8 +10,8 @@ $ curl https://sh.rustup.rs -sSf | sh
 ```
 Select the default option 1 and once completed, check the installation.
 ```
-$ rustc –version
-$ cargo –version
+$ rustc --version
+$ cargo --version
 ```
 The next step is building gdrive.<br>
 Start by checking the size of swap memory (`$ free -m`). It needs to be 2 GByte or more.<br>
@@ -46,7 +46,7 @@ Or<br>
 ![output image]( https://qengineering.eu/github/GoogleNewProject.webp )<br/><br/>
 ### 3 Give the project a name, like YoloCam.<br>
 ![output image]( https://qengineering.eu/github/GoogleNewProject2.webp )<br/>
-Wait a few second until the project is created by Google.<br><br>
+Wait a few seconds until the project is created by Google.<br><br>
 ### 4 Select your project.<br>
 ![output image]( https://qengineering.eu/github/GoogleNewProject3.webp )<br/><br/>
 ### 5 Go to Google Drive Api under marketplace.<br>
